@@ -3,13 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V17.4.0 (02.12.2026)
+## Latest version: V17.5.0 (02.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V17.4.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.4.0/K_Factory_Setup_V17.4.0.exe) |
-| Android | [K_Factory_V17.4.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.4.0/K_Factory_V17.4.0.apk) |
+| Windows | [K_Factory_Setup_V17.5.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.5.0/K_Factory_Setup_V17.5.0.exe) |
+| Android | [K_Factory_V17.5.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.5.0/K_Factory_V17.5.0.apk) |
 
+**New in V17.5.0:** New team job Admin (Admin & Purchasing): buys tools and raw material, keeps the expenses and bills (water, electricity …, never salary), saves orders and makes DOs. Admin never sees prices, invoices, revenue, profit, pay, people or KPI. The Planner job is removed – the Manager now writes the raw material size, saves program files and estimates; old Planner logins stop, records stay. Order emails show the price to the boss only.
+**V17.5.0 အသစ်:** အဖွဲ့အလုပ် အသစ် Admin (Admin & Purchasing): Tool နဲ့ Raw material ဝယ်၊ ထွက်ငွေနဲ့ Bill (ရေ၊ မီး … လစာ မပါ) မှတ်၊ Order သိမ်းပြီး DO ထုတ်။ ဈေးနှုန်း၊ Invoice၊ ဝင်ငွေ၊ အမြတ်၊ လစာ၊ ဝန်ထမ်း၊ KPI မမြင်ရ။ Planner ကို ဖယ်ပြီး – Raw material Size၊ Program ဖိုင်၊ ကြာချိန် ခန့်မှန်းကို Manager လုပ်၊ Planner Login အဟောင်း မဝင်ရတော့၊ မှတ်တမ်း ကျန်။ Order Email ဈေးနှုန်းကို သူဌေးပဲ မြင်ရ။
 **New in V17.4.0:** Team jobs are now Manager, Planner and HR (the Accountant becomes the Manager, the Programmer the Planner - same people, logins and records). Revenue, profit, prices, invoices, customer payments and expenses: the boss only. Pay: the boss and HR. The Manager makes DOs without prices and can look at attendance; the Planner sees KPI. Only the boss gives, changes or resets these jobs.
 **V17.4.0 အသစ်:** အဖွဲ့အလုပ် Manager၊ Planner၊ HR (စာရင်းကိုင် → Manager၊ Programmer → Planner – လူ၊ Login၊ မှတ်တမ်း အတူတူ)။ ဝင်ငွေ၊ အမြတ်၊ ဈေးနှုန်း၊ Invoice၊ ငွေပေးချေမှု၊ အသုံးစရိတ်: သူဌေးသာ။ လစာ: သူဌေးနဲ့ HR။ Manager က DO (ဈေးမပါ) လုပ်ပြီး Attendance ကြည့်ရ၊ Planner က KPI ကြည့်ရ။ ဒီအလုပ်တွေကို သူဌေးပဲ ပေး/ပြောင်း/Reset လုပ်ရ။
 **New in V17.3.4:** Payroll: after the cut for absent days, a worker on monthly pay always gets at least the days he came × one day (a month with 27 work days, came 1 day: 153.85, not 0), never more than the monthly pay. The payroll status now says "Not closed yet".
