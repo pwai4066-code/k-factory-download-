@@ -3,13 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V17.3.4 (27.11.2026)
+## Latest version: V17.4.0 (02.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V17.3.4.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.3.4/K_Factory_Setup_V17.3.4.exe) |
-| Android | [K_Factory_V17.3.4.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.3.4/K_Factory_V17.3.4.apk) |
+| Windows | [K_Factory_Setup_V17.4.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.4.0/K_Factory_Setup_V17.4.0.exe) |
+| Android | [K_Factory_V17.4.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.4.0/K_Factory_V17.4.0.apk) |
 
+**New in V17.4.0:** Team jobs are now Manager, Planner and HR (the Accountant becomes the Manager, the Programmer the Planner - same people, logins and records). Revenue, profit, prices, invoices, customer payments and expenses: the boss only. Pay: the boss and HR. The Manager makes DOs without prices and can look at attendance; the Planner sees KPI. Only the boss gives, changes or resets these jobs.
+**V17.4.0 အသစ်:** အဖွဲ့အလုပ် Manager၊ Planner၊ HR (စာရင်းကိုင် → Manager၊ Programmer → Planner – လူ၊ Login၊ မှတ်တမ်း အတူတူ)။ ဝင်ငွေ၊ အမြတ်၊ ဈေးနှုန်း၊ Invoice၊ ငွေပေးချေမှု၊ အသုံးစရိတ်: သူဌေးသာ။ လစာ: သူဌေးနဲ့ HR။ Manager က DO (ဈေးမပါ) လုပ်ပြီး Attendance ကြည့်ရ၊ Planner က KPI ကြည့်ရ။ ဒီအလုပ်တွေကို သူဌေးပဲ ပေး/ပြောင်း/Reset လုပ်ရ။
 **New in V17.3.4:** Payroll: after the cut for absent days, a worker on monthly pay always gets at least the days he came × one day (a month with 27 work days, came 1 day: 153.85, not 0), never more than the monthly pay. The payroll status now says "Not closed yet".
 **V17.3.4 အသစ်:** လစာ: ပျက်ရက် ဖြတ်ပြီးနောက် လစဉ်လစာသမားက လာတဲ့ရက် × တစ်ရက်လစာ ကို အနည်းဆုံး ရ (27 ရက်ရှိတဲ့လ 1 ရက်ပဲလာရင် 0 မဟုတ်ဘဲ 153.85)၊ လစဉ်လစာထက် မကျော်။ လစာ အခြေအနေကို "မပိတ်ရသေး" လို့ ပြ။
 **New in V17.3.3:** Payroll: closing the wrong month is stopped – a month not over yet is closed only after a clear yes, a month that has not started cannot be closed. While last month is not closed, the boss and HR see a reminder every day; the first 7 days the payroll opens on last month. The cut for absent days is never more than the basic pay.
