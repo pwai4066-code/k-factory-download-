@@ -3,13 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V17.5.0 (02.12.2026)
+## Latest version: V17.5.1 (05.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V17.5.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.5.0/K_Factory_Setup_V17.5.0.exe) |
-| Android | [K_Factory_V17.5.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.5.0/K_Factory_V17.5.0.apk) |
+| Windows | [K_Factory_Setup_V17.5.1.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.5.1/K_Factory_Setup_V17.5.1.exe) |
+| Android | [K_Factory_V17.5.1.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.5.1/K_Factory_V17.5.1.apk) |
 
+**New in V17.5.1:** K Factory Cloud: when the computer was just turned on and the Cloud does not answer yet, K Factory waits calmly (yellow) and tries again every minute; the red box shows only after 30 minutes. Inside: ready for the Microsoft Store version.
+**V17.5.1 အသစ်:** ကွန်ပျူတာ ဖွင့်ခါစ K Factory Cloud မဖြေသေးရင် အဝါရောင်နဲ့ စောင့်ပြီး ၁ မိနစ်တစ်ခါ အလိုလို ပြန်ကြိုးစား၊ ၃၀ မိနစ်ကြာမှ အနီရောင် ပြ။
 **New in V17.5.0:** New team job Admin (Admin & Purchasing): buys tools and raw material, keeps the expenses and bills (water, electricity …, never salary), saves orders and makes DOs. Admin never sees prices, invoices, revenue, profit, pay, people or KPI. The Planner job is removed – the Manager now writes the raw material size, saves program files and estimates; old Planner logins stop, records stay. Order emails show the price to the boss only.
 **V17.5.0 အသစ်:** အဖွဲ့အလုပ် အသစ် Admin (Admin & Purchasing): Tool နဲ့ Raw material ဝယ်၊ ထွက်ငွေနဲ့ Bill (ရေ၊ မီး … လစာ မပါ) မှတ်၊ Order သိမ်းပြီး DO ထုတ်။ ဈေးနှုန်း၊ Invoice၊ ဝင်ငွေ၊ အမြတ်၊ လစာ၊ ဝန်ထမ်း၊ KPI မမြင်ရ။ Planner ကို ဖယ်ပြီး – Raw material Size၊ Program ဖိုင်၊ ကြာချိန် ခန့်မှန်းကို Manager လုပ်၊ Planner Login အဟောင်း မဝင်ရတော့၊ မှတ်တမ်း ကျန်။ Order Email ဈေးနှုန်းကို သူဌေးပဲ မြင်ရ။
 **New in V17.4.0:** Team jobs are now Manager, Planner and HR (the Accountant becomes the Manager, the Programmer the Planner - same people, logins and records). Revenue, profit, prices, invoices, customer payments and expenses: the boss only. Pay: the boss and HR. The Manager makes DOs without prices and can look at attendance; the Planner sees KPI. Only the boss gives, changes or resets these jobs.
