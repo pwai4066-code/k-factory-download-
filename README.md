@@ -3,12 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V17.6.1 (07.12.2026)
+## Latest version: V18.0.0 (07.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V17.6.1.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.6.1/K_Factory_Setup_V17.6.1.exe) |
-| Android | [K_Factory_V17.6.1.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.6.1/K_Factory_V17.6.1.apk) |
+| Windows | [K_Factory_Setup_V18.0.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.0.0/K_Factory_Setup_V18.0.0.exe) |
+| Android | [K_Factory_V18.0.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.0.0/K_Factory_V18.0.0.apk) |
+
+**New in V18.0.0:** Reminders in Telegram. Every hour the people you tick get the list of order lines from emails that are not saved in K Factory yet – a line drops out by itself when it is saved (📝 form or typed in the app) or when the boss marks it "Not to save" with a reason. Also, once a day: programs not finished (no G-code yet), raw material not ordered yet, raw material ordered but not arrived – so many days before the date. Each one: on / off, who gets it, the days. No prices in the reminders.
+**V18.0.0 အသစ်:** Telegram သတိပေးချက်။ K Factory ထဲ မသွင်းရသေးတဲ့ Email Order လိုင်းတွေကို ရွေးထားတဲ့သူတွေဆီ တစ်နာရီတစ်ခါ ပို့ – သွင်းပြီးတာနဲ့ (📝 ဖောင် သို့ App ထဲ ရိုက်) ဒါမှမဟုတ် သူဌေးက အကြောင်းပြချက်နဲ့ "မသွင်းပါ" မှတ်ရင် အလိုလို ထွက်။ တစ်နေ့တစ်ခါ: Program မပြီးသေးတာ (G-code မရှိ)၊ Raw Material မမှာရသေး၊ မှာပြီး မရောက်သေး – ရက်မတိုင်ခင် သတ်မှတ်ရက်မှာ။ တစ်ခုချင်း ဖွင့်/ပိတ်၊ ဘယ်သူရမလဲ၊ ရက် ရွေးလို့ရ။ ဈေးနှုန်း မပါ။
 
 **New in V17.6.1:** K Factory Cloud: when several emails come at the same moment, no 📝 order form is lost any more (before, a form could say "This form is old"). The forms and ✅ cards are kept on the K Factory computer, and the emails go to the Cloud one by one.
 **V17.6.1 အသစ်:** Email အများကြီး တစ်ပြိုင်နက် ဝင်လာလည်း 📝 Order ဖောင် မပျောက်တော့ပါ။ ဖောင်တွေနဲ့ ✅ Card တွေကို K Factory ကွန်ပျူတာထဲမှာ သိမ်းပြီး Email တွေကို Cloud ဆီ တစ်စောင်ချင်း ပို့ပါတယ်။

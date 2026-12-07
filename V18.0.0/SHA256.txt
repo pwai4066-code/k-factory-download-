@@ -1,0 +1,2 @@
+6104b7a75b3aa54b53f0470ed407580df11b9c54b7d74cecbf067d86cca5e834  K_Factory_Setup_V18.0.0.exe
+143ac6b78fb613aa7ebe6747ad4e6c083ecd2aef49c0d431bb6159f54350ca4c  K_Factory_V18.0.0.apk
