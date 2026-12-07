@@ -3,12 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V17.6.0 (06.12.2026)
+## Latest version: V17.6.1 (07.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V17.6.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.6.0/K_Factory_Setup_V17.6.0.exe) |
-| Android | [K_Factory_V17.6.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.6.0/K_Factory_V17.6.0.apk) |
+| Windows | [K_Factory_Setup_V17.6.1.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.6.1/K_Factory_Setup_V17.6.1.exe) |
+| Android | [K_Factory_V17.6.1.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V17.6.1/K_Factory_V17.6.1.apk) |
+
+**New in V17.6.1:** K Factory Cloud: when several emails come at the same moment, no 📝 order form is lost any more (before, a form could say "This form is old"). The forms and ✅ cards are kept on the K Factory computer, and the emails go to the Cloud one by one.
+**V17.6.1 အသစ်:** Email အများကြီး တစ်ပြိုင်နက် ဝင်လာလည်း 📝 Order ဖောင် မပျောက်တော့ပါ။ ဖောင်တွေနဲ့ ✅ Card တွေကို K Factory ကွန်ပျူတာထဲမှာ သိမ်းပြီး Email တွေကို Cloud ဆီ တစ်စောင်ချင်း ပို့ပါတယ်။
 
 **New in V17.6.0:** Every work email (orders, price questions, complaints, suppliers, payments …) is told to the boss in Telegram: a short line and the full report by voice in his language – right away, or once a day at the hour he picks (complaints and cancels always right away). A customer email that changes an order (date, quantity, REV, cancel) is matched to the open order and comes with ✅ / ❌ for the Boss and the Manager; nothing changes before ✅ and every change is recorded. New Manager link for Telegram.
 **V17.6.0 အသစ်:** အလုပ်နဲ့ဆိုင်တဲ့ Email တိုင်း (Order၊ ဈေးမေး၊ Complaint၊ Supplier၊ ငွေပေးချေ …) ကို သူဌေးဆီ Telegram မှာ စာတိုတစ်ကြောင်း နဲ့ သူ့ဘာသာစကား အသံနဲ့ အပြည့်အစုံ ပြော – ချက်ချင်း (သို့) ရွေးထားတဲ့ အချိန်မှာ တစ်နေ့ တစ်ခါ (Complaint နဲ့ Cancel က အမြဲ ချက်ချင်း)။ Order ပြင်ခိုင်းတဲ့ Customer Email ကို ဖွင့်ထားတဲ့ Order နဲ့ ချိတ်ပြီး သူဌေးနဲ့ Manager ဆီ ✅ / ❌ နဲ့ ပို့၊ ✅ မနှိပ်မချင်း ဘာမှ မပြောင်း၊ ပြောင်းတာတိုင်း မှတ်တမ်းတင်။ Telegram အတွက် Manager Link အသစ်။
