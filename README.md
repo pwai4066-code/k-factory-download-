@@ -3,12 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.0.0 (07.12.2026)
+## Latest version: V18.1.0 (07.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.0.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.0.0/K_Factory_Setup_V18.0.0.exe) |
-| Android | [K_Factory_V18.0.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.0.0/K_Factory_V18.0.0.apk) |
+| Windows | [K_Factory_Setup_V18.1.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.1.0/K_Factory_Setup_V18.1.0.exe) |
+| Android | [K_Factory_V18.1.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.1.0/K_Factory_V18.1.0.apk) |
+
+**New in V18.1.0:** Telegram (Boss): a smart secretary. She reads K Factory as often as she needs, remembers what you talked about, and does what you ask – change a delivery date, write a remark, change a status, cancel an order, put raw material on the list to buy, send a message or a notice. Every change comes as a ✅ card first. When she is not sure (a drawing that is not there, a name written wrongly, two orders that fit) she asks back with buttons – she never guesses.
+**V18.1.0 အသစ်:** Telegram (သူဌေး): Smart အတွင်းရေးမှူး။ K Factory ကို လိုသလောက် ဖတ်၊ ပြောခဲ့တာ မှတ်ထား၊ ခိုင်းတာ လုပ်ပေး – Delivery ရက်ပြောင်း၊ Remark ရေး၊ Status ပြောင်း၊ Order Cancel၊ Raw Material ဝယ်စာရင်းထည့်၊ စာ / Notice ပို့။ ပြောင်းတာတိုင်း ✅ ကတ် အရင်လာ။ မသေချာရင် (မရှိတဲ့ Drawing၊ နာမည် မှားရေး၊ Order နှစ်ခု ကိုက်) ခလုတ်နဲ့ ပြန်မေး – မှန်းပြီး မလုပ်။
 
 **New in V18.0.0:** Reminders in Telegram. Every hour the people you tick get the list of order lines from emails that are not saved in K Factory yet – a line drops out by itself when it is saved (📝 form or typed in the app) or when the boss marks it "Not to save" with a reason. Also, once a day: programs not finished (no G-code yet), raw material not ordered yet, raw material ordered but not arrived – so many days before the date. Each one: on / off, who gets it, the days. No prices in the reminders.
 **V18.0.0 အသစ်:** Telegram သတိပေးချက်။ K Factory ထဲ မသွင်းရသေးတဲ့ Email Order လိုင်းတွေကို ရွေးထားတဲ့သူတွေဆီ တစ်နာရီတစ်ခါ ပို့ – သွင်းပြီးတာနဲ့ (📝 ဖောင် သို့ App ထဲ ရိုက်) ဒါမှမဟုတ် သူဌေးက အကြောင်းပြချက်နဲ့ "မသွင်းပါ" မှတ်ရင် အလိုလို ထွက်။ တစ်နေ့တစ်ခါ: Program မပြီးသေးတာ (G-code မရှိ)၊ Raw Material မမှာရသေး၊ မှာပြီး မရောက်သေး – ရက်မတိုင်ခင် သတ်မှတ်ရက်မှာ။ တစ်ခုချင်း ဖွင့်/ပိတ်၊ ဘယ်သူရမလဲ၊ ရက် ရွေးလို့ရ။ ဈေးနှုန်း မပါ။
