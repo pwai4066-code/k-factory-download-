@@ -3,13 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.3.0 (08.12.2026)
+## Latest version: V18.3.1 (09.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.3.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.0/K_Factory_Setup_V18.3.0.exe) |
-| Android | [K_Factory_V18.3.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.0/K_Factory_V18.3.0.apk) |
+| Windows | [K_Factory_Setup_V18.3.1.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.1/K_Factory_Setup_V18.3.1.exe) |
+| Android | [K_Factory_V18.3.1.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.1/K_Factory_V18.3.1.apk) |
 
+**New in V18.3.1:** ↩️ Undo after every change in People & Machines (people, IDs, shifts, who works which shift, machines) – it stays until the next action; only the person who made the change, or the boss, can undo; a new record is never deleted (Undo = Active No); every Undo is in the change log. People → Edit → ✏️ Change ID: a free ID, or swap with another person (e.g. K0001 ↔ K0005); two people never share an ID. Save shift pressed twice no longer makes "Day, Day, Day" – old copies set to Active = No.
+**V18.3.1 အသစ်:** People & Machines မှာ ပြင်ပြီးတိုင်း ↩️ Undo (နောက်တစ်ခု မလုပ်မချင်း ပေါ်နေ၊ ပြင်သူ (သို့) သူဌေးပဲ၊ ဘာမှ မဖျက် – အသစ်ကို Active No လုပ်၊ Change log ထဲ မှတ်)။ ✏️ ID ပြောင်း: ID အလွတ် (သို့) တခြားသူနဲ့ လဲ (K0001 ↔ K0005)၊ ID တူ ဘယ်တော့မှ မရှိ။ Save shift နှစ်ခါနှိပ်လည်း Day Day Day မထွက်တော့ – အပိုတွေ Active No။
 **New in V18.3.0:** Telegram speaks one colour language: 🟥 act now (rings), 🟧 to do today (rings once, later quietly), 🟩 done, ⬜ just to know (quiet); buttons green = yes, red = no, blue = open. Every email order is its own card with its own 📝 button and turns 🟩 ✅ by itself after Save. No PO number, or a subject that asks for a price: only the Boss is asked first – ✅ real order or 💰 price request (a price request is never counted as an order). Who may do what: Boss and Manager talk with the AI (☰ /orders /today /late /help); the Admin only sends photos – receipts, tool lists, expense lists – saved after ✅, orders only on the computer; Staff only receive. K Factory checks it too.
 **V18.3.0 အသစ်:** Telegram အရောင်တစ်မျိုးတည်း: 🟥 ချက်ချင်းလုပ် (အသံမြည်)၊ 🟧 ဒီနေ့လုပ် (ပထမတစ်ခါ မြည်၊ နောက် အသံမမြည်)၊ 🟩 ပြီးပြီ၊ ⬜ သိရုံ (အသံမမြည်)၊ ခလုတ် အစိမ်း = လုပ်မယ်၊ အနီ = မလုပ်၊ အပြာ = ဖွင့်။ Email Order တစ်ခုချင်း ကိုယ်ပိုင်ကတ်နဲ့ 📝 ခလုတ်၊ Save ပြီးရင် 🟩 ✅ အလိုလိုပြောင်း။ PO မပါ (သို့) ခေါင်းစဉ်မှာ ဈေးမေးရင် သူဌေးကိုပဲ အရင်မေး – ✅ အတည် Order / 💰 ဈေးမေးတာ (ဈေးမေးတာ Order အဖြစ် ဘယ်တော့မှ မရေတွက်)။ လုပ်ခွင့်: သူဌေးနဲ့ Manager AI နဲ့ စကားပြော (☰ /orders /today /late /help)၊ Admin ဓာတ်ပုံပဲ ပို့ – ဘောင်ချာ၊ Tool စာရင်း၊ ထွက်ငွေ – ✅ နှိပ်မှ သိမ်း၊ Order ကွန်ပျူတာမှာပဲ၊ ဝန်ထမ်း စာလက်ခံရုံ။ K Factory ကလည်း ထပ်စစ်။
 
