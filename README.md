@@ -3,12 +3,15 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.1.0 (07.12.2026)
+## Latest version: V18.2.0 (08.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.1.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.1.0/K_Factory_Setup_V18.1.0.exe) |
-| Android | [K_Factory_V18.1.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.1.0/K_Factory_V18.1.0.apk) |
+| Windows | [K_Factory_Setup_V18.2.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.2.0/K_Factory_Setup_V18.2.0.exe) |
+| Android | [K_Factory_V18.2.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.2.0/K_Factory_V18.2.0.apk) |
+
+**New in V18.2.0:** AI Inbox: every order line from an email that is not in K Factory yet is a card for the Boss, the Manager and the Admin (Approve = saved, Reject = the reminders stop; saved another way = the card closes by itself). Telegram (Boss): ask the secretary which email orders are not saved – she tells you and sends the 📝 forms again. Reminders go to jobs only – Boss, Manager, Admin.
+**V18.2.0 အသစ်:** AI Inbox: K Factory ထဲ မသွင်းရသေးတဲ့ Email Order လိုင်းတိုင်း သူဌေး၊ Manager၊ Admin အတွက် ကတ်အဖြစ် ပြ (Approve = သိမ်း၊ Reject = သတိပေးချက် ရပ်၊ တခြားနည်းနဲ့ သွင်းရင် အလိုလို ပိတ်)။ Telegram (သူဌေး): မသွင်းရသေးတဲ့ Email Order တွေ မေးရင် စာရင်းပြော + 📝 ဖောင် ထပ်ပို့။ သတိပေးချက် ရာထူးအလိုက်ပဲ – သူဌေး၊ Manager၊ Admin။
 
 **New in V18.1.0:** Telegram (Boss): a smart secretary. She reads K Factory as often as she needs, remembers what you talked about, and does what you ask – change a delivery date, write a remark, change a status, cancel an order, put raw material on the list to buy, send a message or a notice. Every change comes as a ✅ card first. When she is not sure (a drawing that is not there, a name written wrongly, two orders that fit) she asks back with buttons – she never guesses.
 **V18.1.0 အသစ်:** Telegram (သူဌေး): Smart အတွင်းရေးမှူး။ K Factory ကို လိုသလောက် ဖတ်၊ ပြောခဲ့တာ မှတ်ထား၊ ခိုင်းတာ လုပ်ပေး – Delivery ရက်ပြောင်း၊ Remark ရေး၊ Status ပြောင်း၊ Order Cancel၊ Raw Material ဝယ်စာရင်းထည့်၊ စာ / Notice ပို့။ ပြောင်းတာတိုင်း ✅ ကတ် အရင်လာ။ မသေချာရင် (မရှိတဲ့ Drawing၊ နာမည် မှားရေး၊ Order နှစ်ခု ကိုက်) ခလုတ်နဲ့ ပြန်မေး – မှန်းပြီး မလုပ်။
