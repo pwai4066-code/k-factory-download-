@@ -3,13 +3,16 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.3.1 (09.12.2026)
+## Latest version: V18.3.2 (09.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.3.1.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.1/K_Factory_Setup_V18.3.1.exe) |
-| Android | [K_Factory_V18.3.1.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.1/K_Factory_V18.3.1.apk) |
+| Windows | [K_Factory_Setup_V18.3.2.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.2/K_Factory_Setup_V18.3.2.exe) |
+| Windows 10 (no .vbs) | [K_Factory_Setup_V18.3.2_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.2/K_Factory_Setup_V18.3.2_Win10.exe) |
+| Android | [K_Factory_V18.3.2.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.2/K_Factory_V18.3.2.apk) |
 
+**New in V18.3.2:** A Windows 10 setup, K_Factory_Setup_V18.3.2_Win10.exe, for computers where Windows Script Host (.vbs) is switched off: the K Factory logo starts it without a .vbs file (a small black window shows for a moment); its updates are Windows 10 ones too. Your records stay.
+**V18.3.2 အသစ်:** Windows Script Host (.vbs) ပိတ်ထားတဲ့ ကွန်ပျူတာတွေအတွက် Windows 10 Setup (K_Factory_Setup_V18.3.2_Win10.exe): logo က .vbs မသုံးဘဲ ဖွင့် (အမည်းရောင် Window ခဏ ပေါ်)၊ Update လည်း Windows 10 ဗားရှင်းပဲ။ စာရင်းတွေ မပျက်။
 **New in V18.3.1:** ↩️ Undo after every change in People & Machines (people, IDs, shifts, who works which shift, machines) – it stays until the next action; only the person who made the change, or the boss, can undo; a new record is never deleted (Undo = Active No); every Undo is in the change log. People → Edit → ✏️ Change ID: a free ID, or swap with another person (e.g. K0001 ↔ K0005); two people never share an ID. Save shift pressed twice no longer makes "Day, Day, Day" – old copies set to Active = No.
 **V18.3.1 အသစ်:** People & Machines မှာ ပြင်ပြီးတိုင်း ↩️ Undo (နောက်တစ်ခု မလုပ်မချင်း ပေါ်နေ၊ ပြင်သူ (သို့) သူဌေးပဲ၊ ဘာမှ မဖျက် – အသစ်ကို Active No လုပ်၊ Change log ထဲ မှတ်)။ ✏️ ID ပြောင်း: ID အလွတ် (သို့) တခြားသူနဲ့ လဲ (K0001 ↔ K0005)၊ ID တူ ဘယ်တော့မှ မရှိ။ Save shift နှစ်ခါနှိပ်လည်း Day Day Day မထွက်တော့ – အပိုတွေ Active No။
 **New in V18.3.0:** Telegram speaks one colour language: 🟥 act now (rings), 🟧 to do today (rings once, later quietly), 🟩 done, ⬜ just to know (quiet); buttons green = yes, red = no, blue = open. Every email order is its own card with its own 📝 button and turns 🟩 ✅ by itself after Save. No PO number, or a subject that asks for a price: only the Boss is asked first – ✅ real order or 💰 price request (a price request is never counted as an order). Who may do what: Boss and Manager talk with the AI (☰ /orders /today /late /help); the Admin only sends photos – receipts, tool lists, expense lists – saved after ✅, orders only on the computer; Staff only receive. K Factory checks it too.
