@@ -3,14 +3,16 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.3.2 (09.12.2026)
+## Latest version: V18.3.3 (11.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.3.2.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.2/K_Factory_Setup_V18.3.2.exe) |
-| Windows 10 (no .vbs) | [K_Factory_Setup_V18.3.2_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.2/K_Factory_Setup_V18.3.2_Win10.exe) |
-| Android | [K_Factory_V18.3.2.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.2/K_Factory_V18.3.2.apk) |
+| Windows | [K_Factory_Setup_V18.3.3.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.3/K_Factory_Setup_V18.3.3.exe) |
+| Windows 10 (no .vbs) | [K_Factory_Setup_V18.3.3_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.3/K_Factory_Setup_V18.3.3_Win10.exe) |
+| Android | [K_Factory_V18.3.3.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.3.3/K_Factory_V18.3.3.apk) |
 
+**New in V18.3.3:** The company name is needed: the first setup asks for it, and on a computer that still says “Your Company” the boss is asked once to type the real name.
+**V18.3.3 အသစ်:** ကုမ္ပဏီနာမည် မဖြစ်မနေ လို – ပထမ Setup မှာ မေး၊ “Your Company” ပြနေသေးတဲ့ ကွန်ပျူတာမှာ သူဌေးကို တစ်ခါ ရိုက်ထည့်ခိုင်း။
 **New in V18.3.2:** A Windows 10 setup, K_Factory_Setup_V18.3.2_Win10.exe, for computers where Windows Script Host (.vbs) is switched off: the K Factory logo starts it without a .vbs file (a small black window shows for a moment); its updates are Windows 10 ones too. Your records stay.
 **V18.3.2 အသစ်:** Windows Script Host (.vbs) ပိတ်ထားတဲ့ ကွန်ပျူတာတွေအတွက် Windows 10 Setup (K_Factory_Setup_V18.3.2_Win10.exe): logo က .vbs မသုံးဘဲ ဖွင့် (အမည်းရောင် Window ခဏ ပေါ်)၊ Update လည်း Windows 10 ဗားရှင်းပဲ။ စာရင်းတွေ မပျက်။
 **New in V18.3.1:** ↩️ Undo after every change in People & Machines (people, IDs, shifts, who works which shift, machines) – it stays until the next action; only the person who made the change, or the boss, can undo; a new record is never deleted (Undo = Active No); every Undo is in the change log. People → Edit → ✏️ Change ID: a free ID, or swap with another person (e.g. K0001 ↔ K0005); two people never share an ID. Save shift pressed twice no longer makes "Day, Day, Day" – old copies set to Active = No.
