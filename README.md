@@ -11,8 +11,8 @@ CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်မျာ�
 | Windows 10 (no .vbs) | [K_Factory_Setup_V18.4.0_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.0/K_Factory_Setup_V18.4.0_Win10.exe) |
 | Android | [K_Factory_V18.4.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.0/K_Factory_V18.4.0.apk) |
 
-**New in V18.4.0:** Quotations – emails marked “💰 Price request” are kept as quotations (never counted as orders); the Boss decides emails without a PO in the app too; a PO that comes later is added after ✅; a drawing photo finds the customer / PO; program files of an old REV are marked.
-**V18.4.0 အသစ်:** Quotation စာရင်း – “💰 ဈေးမေးတာ” Email တွေကို Quotation အဖြစ် သိမ်း (Order မဟုတ်)၊ PO မပါတဲ့ Email ကို App ထဲမှာလည်း သူဌေး ရွေးလို့ရ၊ PO နောက်မှရောက်ရင် ✅ နှိပ်မှ ထည့်၊ Drawing ဓာတ်ပုံနဲ့ Customer / PO ရှာ၊ REV ဟောင်း Program ဖိုင်တွေကို မှတ်ပြ။
+**New in V18.4.0:** Quotations – emails marked “💰 Price request” are kept as quotations (never counted as orders); the Boss decides emails without a PO in the app too; program files of an old REV are marked.
+**V18.4.0 အသစ်:** Quotation စာရင်း – “💰 ဈေးမေးတာ” Email တွေကို Quotation အဖြစ် သိမ်း (Order မဟုတ်)၊ PO မပါတဲ့ Email ကို App ထဲမှာလည်း သူဌေး ရွေးလို့ရ၊ REV ဟောင်း Program ဖိုင်တွေကို မှတ်ပြ။
 **New in V18.3.3:** The company name is needed: the first setup asks for it, and on a computer that still says “Your Company” the boss is asked once to type the real name.
 **V18.3.3 အသစ်:** ကုမ္ပဏီနာမည် မဖြစ်မနေ လို – ပထမ Setup မှာ မေး၊ “Your Company” ပြနေသေးတဲ့ ကွန်ပျူတာမှာ သူဌေးကို တစ်ခါ ရိုက်ထည့်ခိုင်း။
 **New in V18.3.2:** A Windows 10 setup, K_Factory_Setup_V18.3.2_Win10.exe, for computers where Windows Script Host (.vbs) is switched off: the K Factory logo starts it without a .vbs file (a small black window shows for a moment); its updates are Windows 10 ones too. Your records stay.
