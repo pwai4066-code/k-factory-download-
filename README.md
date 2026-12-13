@@ -3,14 +3,16 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.4.0 (13.12.2026)
+## Latest version: V18.4.1 (13.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.4.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.0/K_Factory_Setup_V18.4.0.exe) |
-| Windows 10 (no .vbs) | [K_Factory_Setup_V18.4.0_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.0/K_Factory_Setup_V18.4.0_Win10.exe) |
-| Android | [K_Factory_V18.4.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.0/K_Factory_V18.4.0.apk) |
+| Windows | [K_Factory_Setup_V18.4.1.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.1/K_Factory_Setup_V18.4.1.exe) |
+| Windows 10 (no .vbs) | [K_Factory_Setup_V18.4.1_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.1/K_Factory_Setup_V18.4.1_Win10.exe) |
+| Android | [K_Factory_V18.4.1.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.1/K_Factory_V18.4.1.apk) |
 
+**New in V18.4.1:** phone sync works again after a person ID was changed or swapped on another device.
+**V18.4.1 အသစ်:** တခြား Device မှာ ဝန်ထမ်း ID ပြောင်း/လဲထားရင် ဖုန်း Sync ရပ်သွားတာ ပြင်ပြီး။
 **New in V18.4.0:** Quotations – emails marked “💰 Price request” are kept as quotations (never counted as orders); the Boss decides emails without a PO in the app too; program files of an old REV are marked.
 **V18.4.0 အသစ်:** Quotation စာရင်း – “💰 ဈေးမေးတာ” Email တွေကို Quotation အဖြစ် သိမ်း (Order မဟုတ်)၊ PO မပါတဲ့ Email ကို App ထဲမှာလည်း သူဌေး ရွေးလို့ရ၊ REV ဟောင်း Program ဖိုင်တွေကို မှတ်ပြ။
 **New in V18.3.3:** The company name is needed: the first setup asks for it, and on a computer that still says “Your Company” the boss is asked once to type the real name.
