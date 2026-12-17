@@ -3,14 +3,16 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.4.2 (14.12.2026)
+## Latest version: V18.5.0 (17.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.4.2.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.2/K_Factory_Setup_V18.4.2.exe) |
-| Windows 10 (no .vbs) | [K_Factory_Setup_V18.4.2_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.2/K_Factory_Setup_V18.4.2_Win10.exe) |
-| Android | [K_Factory_V18.4.2.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.4.2/K_Factory_V18.4.2.apk) |
+| Windows | [K_Factory_Setup_V18.5.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.5.0/K_Factory_Setup_V18.5.0.exe) |
+| Windows 10 (no .vbs) | [K_Factory_Setup_V18.5.0_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.5.0/K_Factory_Setup_V18.5.0_Win10.exe) |
+| Android | [K_Factory_V18.5.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.5.0/K_Factory_V18.5.0.apk) |
 
+**New in V18.5.0:** Safer K Factory Cloud: only the K Factory app can connect to it, so no other program can take over your company's Telegram secretary.
+**V18.5.0 အသစ်:** K Factory Cloud ပိုလုံခြုံ – K Factory App ကသာ ချိတ်လို့ရပြီး တခြား Program က Telegram အတွင်းရေးမှူးကို လာယူလို့ မရတော့ပါ။
 **New in V18.4.2:** K Factory opens even when the Google Drive of the account is full – records stay on the computer and go to the other devices when there is space again; a plain “Google Drive is full” message shows where to free space. Telegram receipt photos: the AI reads what was bought and picks the right expense category.
 **V18.4.2 အသစ်:** Account ရဲ့ Google Drive ပြည့်နေလည်း K Factory ပွင့် – Record တွေ ကွန်ပျူတာမှာ ရှိနေပြီး နေရာပြန်ရရင် တခြား Device တွေဆီ ရောက်၊ “Google Drive ပြည့်နေပါပြီ” လို့ ရိုးရိုးပြပြီး ဘယ်မှာ ရှင်းရမလဲ ပြ။ Telegram ဘောက်ချာ ဓာတ်ပုံ: ဘာပစ္စည်းဝယ်လဲ AI ဖတ်ပြီး Category မှန် ရွေး။
 **New in V18.4.1:** phone sync works again after a person ID was changed or swapped on another device.
