@@ -3,14 +3,16 @@
 Stock, order and production system for small and medium CNC factory companies.
 CNC စက်ရုံ ကုမ္ပဏီ အသေး/အလတ်များအတွက် Stock · Order · ထုတ်လုပ်မှု စနစ်။
 
-## Latest version: V18.5.0 (17.12.2026)
+## Latest version: V18.6.0 (19.12.2026)
 
 | | File |
 |---|---|
-| Windows | [K_Factory_Setup_V18.5.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.5.0/K_Factory_Setup_V18.5.0.exe) |
-| Windows 10 (no .vbs) | [K_Factory_Setup_V18.5.0_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.5.0/K_Factory_Setup_V18.5.0_Win10.exe) |
-| Android | [K_Factory_V18.5.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.5.0/K_Factory_V18.5.0.apk) |
+| Windows | [K_Factory_Setup_V18.6.0.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.6.0/K_Factory_Setup_V18.6.0.exe) |
+| Windows 10 (no .vbs) | [K_Factory_Setup_V18.6.0_Win10.exe](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.6.0/K_Factory_Setup_V18.6.0_Win10.exe) |
+| Android | [K_Factory_V18.6.0.apk](https://github.com/pwai4066-code/k-factory-download-/raw/main/V18.6.0/K_Factory_V18.6.0.apk) |
 
+**New in V18.6.0:** Sample data – a new K Factory starts with a made-up CNC factory (20 people, 8 machines, 8 customers, one month back and one month ahead), so you can see how everything works. A red button in Settings → General deletes all sample data (Boss password); your own records are never touched.
+**V18.6.0 အသစ်:** နမူနာ Data – K Factory အသစ်က စိတ်ကူးယဉ် CNC စက်ရုံ (လူ ၂၀၊ စက် ၈၊ Customer ၈၊ ပြီးခဲ့တဲ့တစ်လနဲ့ လာမယ့်တစ်လ) နဲ့ စလို့ အားလုံး ဘယ်လိုအလုပ်လုပ်လဲ မြင်ရ။ Settings → General ထဲက အနီရောင်ခလုတ်နဲ့ နမူနာ Data အားလုံး ဖျက်လို့ရ (Boss Password)၊ ကိုယ်တိုင်ထည့်ထားတဲ့ Record တွေ လုံးဝမထိ။
 **New in V18.5.0:** Safer K Factory Cloud: only the K Factory app can connect to it, so no other program can take over your company's Telegram secretary.
 **V18.5.0 အသစ်:** K Factory Cloud ပိုလုံခြုံ – K Factory App ကသာ ချိတ်လို့ရပြီး တခြား Program က Telegram အတွင်းရေးမှူးကို လာယူလို့ မရတော့ပါ။
 **New in V18.4.2:** K Factory opens even when the Google Drive of the account is full – records stay on the computer and go to the other devices when there is space again; a plain “Google Drive is full” message shows where to free space. Telegram receipt photos: the AI reads what was bought and picks the right expense category.
